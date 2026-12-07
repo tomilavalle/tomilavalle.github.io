@@ -72,6 +72,7 @@
         if (v._vis) v.play().catch(() => {});
       }).catch(() => {});
     });
+    if (box.dataset.start) v.addEventListener("loadedmetadata", () => { v.currentTime = +box.dataset.start; }, { once: true });
     v.src = src;
     vids.push(v);
   });
