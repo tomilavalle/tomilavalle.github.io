@@ -47,12 +47,12 @@ img,video{display:block;max-width:100%}
 /* fondo oscurecido */
 .shade{position:absolute;inset:0;overflow:hidden}
 .shade>img,.shade>video{width:100%;height:100%;object-fit:cover}
-.shade::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,11,11,.85),rgba(11,11,11,.92))}
+.shade::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,11,11,.72),rgba(11,11,11,.82))}
 .shade .slot{z-index:4;top:calc(30px + 70px*var(--k));left:16px}
 
 /* fondo teñido de rojo */
 .tint{position:absolute;inset:0;overflow:hidden}
-.tint>img,.tint>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(.8)}
+.tint>img,.tint>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(1)}
 .tint::before{content:"";position:absolute;inset:0;background:var(--red);mix-blend-mode:multiply;opacity:var(--r,.9);z-index:1}
 .tint::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,var(--d,.3));z-index:1}
 .tint .slot{z-index:4;top:12px;left:12px}
@@ -74,7 +74,7 @@ img,video{display:block;max-width:100%}
 .lang b{color:var(--red2)}
 
 /* portada */
-.hero{position:relative;min-height:590px;display:flex;flex-direction:column;align-items:center;padding:88px 16px 150px}
+.hero{position:relative;isolation:isolate;min-height:590px;display:flex;flex-direction:column;align-items:center;padding:88px 16px 150px}
 .hello{position:relative;z-index:2;width:min(900px,100%);background:var(--red);border:12px solid var(--bk);padding:34px clamp(18px,4vw,50px) 38px;text-align:center}
 .hello h1{font-family:AB;font-weight:400;font-size:clamp(30px,5.2vw,60px);line-height:1}
 .hello .p{font-size:clamp(17px,1.6vw,22px);margin:18px auto 0;max-width:700px}
@@ -188,6 +188,7 @@ img,video{display:block;max-width:100%}
   .intro{gap:18px}
 }
 @media (max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:701px) and (max-width:1100px){.car{--cw:48vw}}
 @media (max-width:700px){
   :root{--k:.5}
   .car{--cw:68vw}

@@ -101,6 +101,14 @@
 
 
 
+  // ---------- Mail: en celular o tablet abre la app de mail en vez de Gmail web ----------
+  if (window.matchMedia("(hover: none) and (pointer: coarse)").matches) {
+    document.querySelectorAll("a[data-mail]").forEach(m => {
+      m.href = "mailto:tomilavalle01@gmail.com";
+      m.removeAttribute("target");
+    });
+  }
+
   // ---------- Menú: marca la sección visible ----------
   const links = [...document.querySelectorAll(".nav a")];
   const secs = links.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);

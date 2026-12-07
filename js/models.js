@@ -68,13 +68,6 @@ window.MODELS = (() => {
       en: "Set of low poly wooden objects modeled in Blender: tables, benches, chairs, barrels, crates, a cart and a ladder.",
       imgs: [[pm("fs_webp/4cc44a232884253.68a64bee6f4d1.png")], [pm("fs_webp/e3c715232884253.68a64bee70eeb.png")], [pm("fs_webp/8f233b232884253.68a64bee7038c.png")], [pm("fs_webp/35cbd0232884253.68a64bee7146f.png")], [pm("fs_webp/ae08f8232884253.68a64bee6fc87.png")]],
       vids: ["PkQWeVPzBrP", "E37KeI5ZkSf"], link: "https://www.behance.net/gallery/232884253/Low-Poly-Wooden-Objects"
-    },
-    {
-      slug: "fences", title: "Wooden Fences", tools: "BLENDER",
-      cover: "assets/img/vallas.jpg",
-      es: "Set de vallas modulares que se repiten y combinan entre sí, para armar cercos de distinto largo sin que se note el empalme.",
-      en: "A set of modular fences that repeat and combine with each other, to build fences of any length without visible seams.",
-      imgs: [["assets/img/vallas.jpg"]], vids: [], link: ""
     }
   ].map(m => {
     // copia local de cada foto, para cuando Behance no carga
