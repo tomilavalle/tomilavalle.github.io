@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomás Lavalle — Unity Developer</title>
+<meta name="claude:search" content="Portfolio personal de un desarrollador de videojuegos en Unity, con un simulador de drones FPV como proyecto principal. Se recorre con scroll: saludo, presentación, el juego, su forma de trabajar con agentes de IA, modelado 3D y contacto. Estética negra, blanca y roja con letra ancha y cortes en diagonal, al estilo de una web de estudio indie.">
+<meta name="description" content="Tomás Lavalle — Unity developer. Programo, modelo en Blender desde cero y trabajo con agentes de IA conectados a Unity y Blender. Creador de Session FPV.">
+<meta property="og:title" content="Tomás Lavalle — Unity Developer">
+<meta property="og:description" content="Programo en Unity, modelo en Blender y trabajo con agentes de IA. Creador de Session FPV.">
+<meta property="og:image" content="assets/img/bando.jpg">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- BARRA -->
+<header class="top">
+  <div>
+    <a class="brand" href="#inicio">TOMÁS LAVALLE</a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#inicio" class="on" data-i="nav.home">inicio</a>
+      <a href="#session-fpv">session fpv</a>
+      <a href="#ia" data-i="nav.ia">ia</a>
+      <a href="#modelado-3d">3d</a>
+      <a href="#contacto" data-i="nav.contact">contacto</a>
+    </nav>
+  </div>
+  <div class="icons">
+    <a class="sq" href="https://www.linkedin.com/in/tomaslavalle-/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 1 0 -4 0"/><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10"/></svg></a>
+    <a class="sq" href="https://github.com/tomilavalle" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"/></svg></a>
+    <a class="sq" href="mailto:tomilavalle01@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"/><path d="M3 7l9 6l9 -6"/></svg></a>
+    <button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Change language"><span id="l-en">EN</span> / <span id="l-es">ES</span></button>
+  </div>
+</header>
+
+<main>
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+  <div class="tint" data-video="assets/video/portada.mp4" style="--r:.9;--d:.25">
+    <img src="assets/img/poster-portada.jpg" alt="">
+    <span class="slot">VIDEO: gameplay de Session FPV en loop (10–15 s)</span>
+  </div>
+  <div class="hello">
+    <h1 data-i="hero.h1">¡HOLA, SOY TOMÁS!</h1>
+    <p class="p" data-i="hero.p">Hago videojuegos en Unity: programo, modelo en Blender desde cero y trabajo con agentes de IA conectados a los dos.</p>
+  </div>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/tomaslavalle-/" target="_blank" rel="noopener"><span class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 1 0 -4 0"/><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10"/></svg></span>LINKEDIN</a>
+    <a href="https://github.com/tomilavalle" target="_blank" rel="noopener"><span class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"/></svg></span>GITHUB</a>
+    <a href="mailto:tomilavalle01@gmail.com"><span class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"/><path d="M3 7l9 6l9 -6"/></svg></span>MAIL</a>
+  </div>
+</section>
+
+<!-- UNITY DEVELOPER -->
+<section class="cut about" id="sobre-mi" style="--poly:polygon(0 calc(64px*var(--k)),21% calc(26px*var(--k)),48% calc(74px*var(--k)),77% calc(8px*var(--k)),100% calc(46px*var(--k)),100% 100%,0 100%)">
+  <div class="in">
+    <div class="shade" data-video="assets/video/manos-radio.mp4">
+      <img src="assets/img/poster-manos-radio.jpg" alt="">
+    </div>
+    <div class="wrap" style="position:relative">
+      <h2 class="big">UNITY DEVELOPER</h2>
+      <svg class="swoosh" viewBox="0 0 1120 48" aria-hidden="true"><path d="M14 30 C 320 8, 720 4, 1104 20" stroke="#AC0505" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M70 41 C 400 26, 780 26, 1050 34" stroke="#AC0505" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      <div class="txt">
+        <div class="hl" data-i="about.hl">Hola, soy Tomás Lavalle</div>
+        <p class="p" data-i="about.p1">Soy técnico en Diseño y Desarrollo de Videojuegos, recibido en la Universidad Siglo 21.</p>
+        <p class="p" data-i="about.p2">Con Session FPV llevé esa formación a un juego completo, <span class="u">preseleccionado para el Anuario de Diseño 2026</span> de la Siglo 21. Lo desarrollé <span class="u">desde cero</span>: multijugador, sonido e interfaz incluidos.</p>
+        <p class="p" data-i="about.p3">Soy autodidacta: aprendo todo el tiempo y me adapto rápido a las nuevas tecnologías, como los agentes de IA con los que trabajo hoy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SESSION FPV -->
+<section class="cut" id="session-fpv" style="--poly:polygon(0 calc(30px*var(--k)),30% calc(70px*var(--k)),62% calc(18px*var(--k)),86% calc(60px*var(--k)),100% calc(28px*var(--k)),100% 100%,0 100%)">
+  <div class="in" style="background:#121212">
+    <div class="wrap">
+      <h2 class="hl sec-title">SESSION FPV</h2>
+      <figure class="m big-video" data-video="assets/video/gameplay.mp4" data-sound>
+        <img src="assets/img/poster-gameplay.jpg" alt="Gameplay de Session FPV volando por el mapa Bando, con la radio en una esquina">
+        <button class="snd" type="button" aria-pressed="false" aria-label="Activar sonido"><svg class="i-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5"/><path d="M16 10l4 4m0 -4l-4 4"/></svg><svg class="i-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 8a5 5 0 0 1 0 8"/><path d="M17.7 5a9 9 0 0 1 0 14"/><path d="M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5"/></svg></button>
+      </figure>
+      <div class="intro">
+        <div>
+          <div class="tag" data-i="s.tag">PROYECTO PRINCIPAL · ABR 2026 – HOY</div>
+          <h3 class="it">Session FPV Simulator</h3>
+        </div>
+        <div>
+          <p class="d" data-i="s.d">Simulador de drones FPV que se vuela con radio real por USB, con física propia, señal analógica simulada y multijugador online. Desarrollo solo en Unity · URP · C# · HLSL.</p>
+          <div class="badge" data-i="s.badge">★ PRESELECCIONADO · ANUARIO DE DISEÑO 2026 · SIGLO 21</div>
+        </div>
+      </div>
+      <div class="rule"></div>
+      <div class="intro" style="margin-top:0">
+        <div>
+          <div class="tag">RADIO · C#</div>
+          <h3 class="it" data-i="c1.h">Radio real por USB</h3>
+        </div>
+        <p class="d" data-i="c1.p">Conectás tu radio por USB y el juego la detecta al instante. Te guía para calibrarla paso a paso y después volás con rates estilo Betaflight, como en un drone real.</p>
+      </div>
+      <figure class="m big-video" data-video="assets/video/calibracion.mp4"><img src="assets/img/poster-calibracion.jpg" alt="Calibración de radio en Session FPV, con la radio real en una esquina"></figure>
+      <div class="rule"></div>
+      <div class="cards">
+        <article class="card">
+          <figure class="m" data-video="assets/video/menus.mp4"><img src="assets/img/poster-menus.jpg" alt="Menú principal de Session FPV"></figure>
+          <div class="tag">UI / UX</div>
+          <h4 class="it" data-i="c2.h">Menús propios</h4>
+          <p data-i="c2.p">Interfaz diseñada desde cero: menú principal, selección de mapas, online y opciones.</p>
+        </article>
+        <article class="card">
+          <figure class="m" data-video="assets/video/taller.mp4"><img src="assets/img/poster-taller.jpg" alt="Taller de drones de Session FPV"></figure>
+          <div class="tag">3D · UI</div>
+          <h4 class="it" data-i="c3.h">Taller de drones</h4>
+          <p data-i="c3.p">Elegís tu drone y lo personalizás: colores, hélices y códigos que desbloquean piezas.</p>
+        </article>
+        <article class="card">
+          <figure class="m" data-video="assets/video/analogica.mp4"><img src="assets/img/poster-analogica.jpg" alt="Vista FPV con señal analógica e interferencia"></figure>
+          <div class="tag">SHADERS · HLSL</div>
+          <h4 class="it" data-i="c4.h">Señal analógica</h4>
+          <p data-i="c4.p">La imagen se rompe con la distancia y los golpes, como en un drone real.</p>
+        </article>
+      </div>
+      <a class="more it" href="https://www.linkedin.com/in/tomaslavalle-/" target="_blank" rel="noopener" data-i="s.more">Ver todo el desarrollo en LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- IA + MCP -->
+<section class="cut" id="ia" style="--band:#0b0b0b;--poly:polygon(0 calc(52px*var(--k)),25% calc(12px*var(--k)),55% calc(62px*var(--k)),80% calc(20px*var(--k)),100% calc(58px*var(--k)),100% 100%,0 100%)">
+  <div class="in" style="background:var(--red)">
+    <div class="wrap ia">
+      <div>
+        <div class="hl k" data-i="ia.hl">CÓMO TRABAJO</div>
+        <h2 class="big" data-i="ia.big">IA + MCP</h2>
+        <p class="p" data-i="ia.p">Programo junto a agentes de IA (Claude Code) conectados por MCP a Unity y a Blender, y los uso para investigar, probar y corregir más rápido. Yo diseño y decido cada cambio; el resultado se ve en la calidad de Session FPV.</p>
+        <div class="chips"><span class="chip">CLAUDE CODE</span><span class="chip">MCP FOR UNITY</span><span class="chip">MCP FOR BLENDER</span></div>
+      </div>
+      <figure class="m" data-video="assets/video/programando.mp4">
+        <img src="assets/img/poster-programando.jpg" alt="Tomás programando Session FPV en su escritorio">
+        <figcaption class="cap" data-i="ia.cap">TIMELAPSE · PROGRAMANDO SESSION FPV</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- MODELADO 3D -->
+<section class="cut" id="modelado-3d" style="--poly:polygon(0 calc(22px*var(--k)),34% calc(66px*var(--k)),58% calc(14px*var(--k)),83% calc(54px*var(--k)),100% calc(16px*var(--k)),100% 100%,0 100%)">
+  <div class="in">
+    <div class="shade"><img src="assets/img/bando.jpg" alt=""></div>
+    <div class="wrap m3-head" style="position:relative">
+      <div>
+        <h2 class="hl sec-title" data-i="m3.t">MODELADO 3D</h2>
+        <p class="m3-sub" data-i="m3.sub">Todos mis modelos, hechos en Blender. Tocá uno para ver más fotos, videos y cómo lo hice.</p>
+      </div>
+
+    </div>
+    <div class="car" id="car" role="region" aria-label="Modelos 3D" tabindex="-1">
+      <div class="car-track" id="car-track"></div>
+      <button class="arw prev" id="car-prev" type="button" aria-label="Anterior / Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M5 12l6 6"/><path d="M5 12l6 -6"/></svg></button>
+        <button class="arw next" id="car-next" type="button" aria-label="Siguiente / Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg></button>
+    </div>
+    <div class="wrap" style="position:relative">
+      <a class="it m3-all" href="https://www.behance.net/tomlavalle" target="_blank" rel="noopener" data-i="m3.all">Ver todo en Behance ↗</a>
+      <div class="cert">
+        <div class="tag" data-i="m3.ct">CERTIFICADO · 2026</div>
+        <h3 class="it" data-i="m3.ch">Diseño 3D · Coderhouse</h3>
+        <a class="cert-img" href="assets/img/certificado-coderhouse.jpg" target="_blank" rel="noopener"><img src="assets/img/certificado-coderhouse.jpg" alt="Certificado de Diseño 3D de Coderhouse a nombre de Tomás Lavalle, enero de 2026" loading="lazy"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="m3d" id="m3d" aria-labelledby="m3d-t">
+  <div class="m3d-in">
+    <button class="m3d-x" id="m3d-x" type="button" aria-label="Cerrar / Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg></button>
+    <div class="tag" id="m3d-tools"></div>
+    <h3 class="big" id="m3d-t"></h3>
+    <p class="m3d-d" id="m3d-d"></p>
+    <div class="m3d-media" id="m3d-media"></div>
+    <a class="btno m3d-link" id="m3d-link" href="#" target="_blank" rel="noopener"></a>
+  </div>
+</dialog>
+
+<!-- HABLEMOS -->
+<section class="cut cta" id="contacto" style="--poly:polygon(0 calc(58px*var(--k)),24% calc(18px*var(--k)),52% calc(66px*var(--k)),79% calc(10px*var(--k)),100% calc(48px*var(--k)),100% 100%,0 100%)">
+  <div class="in">
+    <div class="tint" data-video="assets/video/hablemos.mp4" style="--r:.85;--d:.55"><img src="assets/img/poster-hablemos.jpg" alt=""></div>
+    <div>
+      <p class="q" data-i="cta.q">¿Buscan un Unity developer que haga un poco de todo?</p>
+      <div style="position:relative;z-index:2;margin-top:36px"><a class="btn" href="mailto:tomilavalle01@gmail.com" data-i="cta.b">HABLEMOS</a></div>
+      <p class="where" data-i="cta.w">BUENOS AIRES · REMOTO O HÍBRIDO</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot">
+    <div class="wrap">
+      <div class="big b1">TOMÁS LAVALLE</div>
+      <div class="bar"></div>
+      <div class="big b2">UNITY DEVELOPER</div>
+      <div class="bar"></div>
+      <div class="info">
+        <div><span class="hl k" data-i="f.loc">UBICACIÓN</span><div>Buenos Aires, Argentina</div></div>
+        <div class="icons">
+          <a class="sq" href="https://www.linkedin.com/in/tomaslavalle-/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 1 0 -4 0"/><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10"/></svg></a>
+          <a class="sq" href="https://github.com/tomilavalle" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"/></svg></a>
+        </div>
+        <div style="text-align:right"><span class="hl k" data-i="f.contact">CONTACTO</span><div><a href="mailto:tomilavalle01@gmail.com" style="text-decoration:underline">tomilavalle01@gmail.com</a></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 TOMÁS LAVALLE</div>
+</footer>
+
+<script src="js/models.js"></script>
+<script src="js/carousel.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
