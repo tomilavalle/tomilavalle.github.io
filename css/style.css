@@ -44,6 +44,10 @@ img,video{display:block;max-width:100%}
 [data-video]:not([data-video=""])>.slot{display:none}
 .m .cap{position:absolute;left:0;right:0;bottom:0;font:12px MO;letter-spacing:1.5px;text-transform:uppercase;padding:10px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));z-index:2}
 
+/* líneas rojas animadas */
+.lines{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.about .in{background:radial-gradient(ellipse 80% 70% at 30% 40%,rgba(172,5,5,.08),transparent 70%),#0d0d0d}
+
 /* fondo oscurecido */
 .shade{position:absolute;inset:0;overflow:hidden}
 .shade>img,.shade>video{width:100%;height:100%;object-fit:cover}
@@ -74,7 +78,7 @@ img,video{display:block;max-width:100%}
 .lang b{color:var(--red2)}
 
 /* portada */
-.hero{position:relative;isolation:isolate;min-height:590px;display:flex;flex-direction:column;align-items:center;padding:88px 16px 150px}
+.hero{position:relative;isolation:isolate;background:radial-gradient(ellipse 70% 60% at 50% 38%,rgba(172,5,5,.16),transparent 70%),#0b0b0b;min-height:590px;display:flex;flex-direction:column;align-items:center;padding:88px 16px 150px}
 .hello{position:relative;z-index:2;width:min(900px,100%);background:var(--red);border:12px solid var(--bk);padding:34px clamp(18px,4vw,50px) 38px;text-align:center}
 .hello h1{font-family:AB;font-weight:400;font-size:clamp(30px,5.2vw,60px);line-height:1}
 .hello .p{font-size:clamp(17px,1.6vw,22px);margin:18px auto 0;max-width:700px}
@@ -110,9 +114,12 @@ img,video{display:block;max-width:100%}
 .badge{display:inline-block;margin-top:18px;border:2px solid var(--red);padding:9px 14px;font-weight:800;font-size:14px;letter-spacing:.5px}
 .rule{height:2px;background:var(--red);margin:50px 0 40px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.card h4{font-size:22px;margin:12px 0 8px;line-height:1.2}
+.card{display:flex;flex-direction:column}
+.card h4{font-size:22px;margin:10px 0 8px;line-height:1.2}
+.card p{flex:1}
+.card .m{margin-top:18px}
 .card p{font-size:16px;color:#bdbdbd}
-.card .tag{margin-top:16px}
+.card .tag{margin-top:0}
 .more{display:inline-block;font-size:18px;margin-top:40px}
 
 /* ia */
