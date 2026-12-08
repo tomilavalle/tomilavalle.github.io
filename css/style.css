@@ -49,6 +49,13 @@ img,video{display:block;max-width:100%}
 .bgv>img,.bgv>video{width:100%;height:100%;object-fit:cover;opacity:.17}
 .about .in{background:radial-gradient(ellipse 80% 70% at 30% 40%,rgba(172,5,5,.08),transparent 70%),#0d0d0d}
 
+/* grilla tipo escena de Unity ("Unity Developer"): el horizonte se alinea con el subrayado rojo del título */
+.grid3d{position:absolute;left:0;right:0;top:var(--hz,40%);bottom:0;overflow:hidden;perspective:520px;perspective-origin:50% 0;pointer-events:none}
+.grid3d .plane{position:absolute;left:-150%;width:400%;bottom:0;height:500%;background-image:linear-gradient(rgba(255,255,255,.13) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.13) 1.5px,transparent 1.5px);background-size:96px 96px;transform:rotateX(78deg);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to top,#000 55%,transparent 96%);mask-image:linear-gradient(to top,#000 55%,transparent 96%);animation:gridmove 7s linear infinite}
+@keyframes gridmove{to{background-position:0 96px}}
+.grid3d .horizon{position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,rgba(172,5,5,.15),rgba(172,5,5,.55) 15%,rgba(224,49,47,.8) 50%,rgba(172,5,5,.55) 85%,rgba(172,5,5,.15));box-shadow:0 0 22px 2px rgba(172,5,5,.45)}
+.grid3d::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(172,5,5,.10),transparent 30%)}
+
 /* fondo oscurecido */
 .shade{position:absolute;inset:0;overflow:hidden}
 .shade>img,.shade>video{width:100%;height:100%;object-fit:cover}
@@ -210,4 +217,4 @@ img,video{display:block;max-width:100%}
   .big-video{box-shadow:6px 6px 0 var(--red)}
   .foot .info{flex-direction:column}
 }
-@media (prefers-reduced-motion:reduce){*:not(.card3d),*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*:not(.card3d):not(.plane),*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

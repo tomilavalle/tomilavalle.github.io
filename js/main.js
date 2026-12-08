@@ -123,3 +123,15 @@
     secs.forEach(s => so.observe(s));
   }
 }
+
+/* grilla de "Unity Developer": ubica el horizonte a la altura del subrayado rojo */
+(function(){
+  var sec=document.querySelector('#sobre-mi .in'), sw=document.querySelector('#sobre-mi .swoosh');
+  if(!sec||!sw) return;
+  function place(){
+    var a=sec.getBoundingClientRect(), b=sw.getBoundingClientRect();
+    sec.style.setProperty('--hz', Math.round(b.top-a.top+b.height*0.55)+'px');
+  }
+  place(); addEventListener('resize',place); addEventListener('load',place);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(place);
+})();
