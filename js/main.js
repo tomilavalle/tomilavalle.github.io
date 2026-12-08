@@ -157,10 +157,6 @@
     var xm=Math.ceil((w/2)*zF/F)+2, z1=zN*0.9, z2=zF*1.8;
     for(var i=-xm;i<=xm;i++){ctx.moveTo(cx+i*F/z1,hy+A/z1); ctx.lineTo(cx+i*F/z2,hy+A/z2);}
     ctx.stroke();
-    // línea del horizonte, suave
-    var hg=ctx.createLinearGradient(0,0,w,0);
-    hg.addColorStop(0,'rgba(172,5,5,0)'); hg.addColorStop(.5,'rgba(224,49,47,.45)'); hg.addColorStop(1,'rgba(172,5,5,0)');
-    ctx.fillStyle=hg; ctx.fillRect(0,hy-1,w,2);
   }
   function frame(t){
     if(!document.hidden){
